@@ -1,0 +1,12 @@
+from numpy import array
+a = array([1, 2, 3, 4])
+b = array([2, 3, 4, 5])
+print(a[0], a[-1])
+print(a + b)
+print(a * b)
+print(a/b)
+print(a.size)
+print(a.dtype)
+print(a.shape)
+print(a.ndim)
+print(a.itemsize)
